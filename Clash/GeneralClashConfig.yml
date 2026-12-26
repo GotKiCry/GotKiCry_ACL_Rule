@@ -587,6 +587,7 @@ cfw-bypass:
   # SteamCN
   - "*.cm.steampowered.com"
   - "*.steamcontent.com"
+  - "*.steamusercontent.com"
   - "*.steamchina.com"
   - "csgo.wmsj.cn"
   - "dota2.wmsj.cn"
